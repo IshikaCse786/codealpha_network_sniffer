@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NetGuard | Network Sniffer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🛡️ NetGuard</h2>
+
+        <p class="side-label">MAIN MENU</p>
+
+        <a href="#dashboard" class="active">📊 Dashboard</a>
+        <a href="#packets">📦 Packet Analysis</a>
+        <a href="#protocols">🌐 Protocols</a>
+        <a href="#about">ℹ️ About Project</a>
+
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            Educational Demo
+        </div>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h1>Network Traffic Monitor</h1>
+                <p>Basic Network Sniffer – CodeAlpha Task 1</p>
+            </div>
+
+            <div class="user-info">
+                <span class="status-dot"></span>
+                Demo Mode
+            </div>
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <div class="welcome">
+                <h2>Network Analysis Dashboard</h2>
+                <p>
+                    Monitor sample network packets and understand
+                    how data travels across a network.
+                </p>
+            </div>
+
+
+            <!-- Statistics -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>📦</span>
+                    <p>Total Packets</p>
+                    <h2 id="totalPackets">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>🌐</span>
+                    <p>IP Packets</p>
+                    <h2 id="ipPackets">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>🔵</span>
+                    <p>TCP Packets</p>
+                    <h2 id="tcpPackets">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>🟣</span>
+                    <p>UDP Packets</p>
+                    <h2 id="udpPackets">0</h2>
+                </div>
+
+            </div>
+
+
+            <!-- Controls -->
+            <div class="control-panel">
+
+                <div>
+                    <h3>Packet Monitoring</h3>
+                    <p>Explore simulated network traffic.</p>
+                </div>
+
+                <div class="controls">
+
+                    <button id="startBtn" class="start-btn">
+                        ▶ Start Demo
+                    </button>
+
+                    <button id="stopBtn" class="stop-btn" disabled>
+                        ■ Stop Demo
+                    </button>
+
+                    <button id="resetBtn" class="reset-btn">
+                        ↻ Reset
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Packet Analysis -->
+        <section class="packet-section" id="packets">
+
+            <div class="section-header">
+                <div>
+                    <h2>Packet Analysis</h2>
+                    <p>Sample source and destination information</p>
+                </div>
+
+                <span class="demo-label">SIMULATED DATA</span>
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Packet ID</th>
+                            <th>Source IP</th>
+                            <th>Destination IP</th>
+                            <th>Protocol</th>
+                            <th>Size</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="packetTable">
+
+                        <tr>
+                            <td colspan="6">
+                                Click Start Demo to display sample packets.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Protocol Information -->
+        <section class="protocol-section" id="protocols">
+
+            <h2>Understanding Network Protocols</h2>
+
+            <div class="protocol-grid">
+
+                <div class="protocol-card">
+                    <span>🔵</span>
+                    <h3>TCP</h3>
+                    <p>
+                        Transmission Control Protocol provides
+                        reliable and ordered data transmission.
+                    </p>
+                </div>
+
+                <div class="protocol-card">
+                    <span>🟣</span>
+                    <h3>UDP</h3>
+                    <p>
+                        User Datagram Protocol provides
+                        connectionless data transmission.
+                    </p>
+                </div>
+
+                <div class="protocol-card">
+                    <span>🟢</span>
+                    <h3>HTTP</h3>
+                    <p>
+                        Hypertext Transfer Protocol is used
+                        for communication between web browsers
+                        and web servers.
+                    </p>
+                </div>
+
+                <div class="protocol-card">
+                    <span>🟠</span>
+                    <h3>DNS</h3>
+                    <p>
+                        Domain Name System translates domain
+                        names into IP addresses.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Information -->
+        <section class="about-section" id="about">
+
+            <h2>About This Project</h2>
+
+            <p>
+                NetGuard is an educational network traffic
+                monitoring dashboard developed for the
+                CodeAlpha Cyber Security Internship.
+            </p>
+
+            <p>
+                It demonstrates packet information, source
+                and destination IP addresses, protocols and
+                basic network traffic analysis using simulated data.
+            </p>
+
+            <div class="tech-stack">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Network Security</span>
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <h3>🛡️ NetGuard</h3>
+            <p>Learning Network Security Through Practical Demonstration</p>
+            <p>CodeAlpha Internship | Task 1</p>
+            <p>© 2026 NetGuard Educational Project</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
